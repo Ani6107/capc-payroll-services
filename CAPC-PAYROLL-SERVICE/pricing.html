@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Get Pricing | CAPC Payroll</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">CAPC Payroll</div>
+    <div class="theme-toggle">
+  <input type="checkbox"  id="theme-switch" style="display: none;">
+  <label for="theme-switch" class="switch"></label>
+</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Offer</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="pricing.html" class="active">Get Pricing</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>💼 Get Pricing</h1>
+    <p>Let’s discuss how CAPC can simplify your global payroll operations. Fill the form and our team will reach out with a tailored proposal.</p>
+  </section>
+
+  <!-- Pricing Plans -->
+  <section class="pricing-grid">
+    <div class="pricing-card">
+      <h2>Starter</h2>
+      <p class="price">$499<span>/month</span></p>
+      <ul>
+        <li>Payroll for up to 25 employees</li>
+        <li>Basic compliance monitoring</li>
+        <li>Dedicated support channel</li>
+      </ul>
+      <a href="#form" class="btn">Get Quote</a>
+    </div>
+
+    <div class="pricing-card featured">
+      <h2>Professional</h2>
+      <p class="price">$1,499<span>/month</span></p>
+      <ul>
+        <li>Payroll for up to 100 employees</li>
+        <li>Multi-country compliance</li>
+        <li>HR & statutory reporting</li>
+        <li>Priority account manager</li>
+      </ul>
+      <a href="#form" class="btn">Get Quote</a>
+    </div>
+
+    <div class="pricing-card">
+      <h2>Enterprise</h2>
+      <p class="price">Custom<span>/month</span></p>
+      <ul>
+        <li>Unlimited employees</li>
+        <li>Custom API integrations</li>
+        <li>Dedicated compliance advisory</li>
+        <li>Full payroll outsourcing</li>
+      </ul>
+      <a href="#form" class="btn">Request Demo</a>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="form" class="contact-form-section">
+    <h2>Request a Quote</h2>
+    <form class="contact-form">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required />
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your business email" required />
+      </div>
+      <div class="form-group">
+        <label>Company Name</label>
+        <input type="text" placeholder="Your company name" />
+      </div>
+      <div class="form-group">
+        <label>Employees Count</label>
+        <select>
+          <option value="">Select range</option>
+          <option>1–25</option>
+          <option>26–100</option>
+          <option>101–500</option>
+          <option>500+</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message / Requirements</label>
+        <textarea rows="4" placeholder="Tell us more about your needs"></textarea>
+      </div>
+      <button type="submit" class="btn">Submit Request</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 CAPC Payroll. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
